@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Preview 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: #000; }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      background: #000 url("assets/hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 28%, rgba(0,0,0,0.05) 60%, rgba(0,0,0,0.2) 100%),
+        linear-gradient(to right, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 45%, rgba(0,0,0,0) 70%);
+    }
+    .block {
+      position: absolute; z-index: 1;
+      left: clamp(1.25rem, 6vw, 6rem);
+      bottom: clamp(2rem, 9vh, 6rem);
+      right: clamp(1.25rem, 6vw, 6rem);
+      color: #f4f1ea;
+    }
+    .label {
+      display: flex; align-items: center; gap: 1rem;
+      font-family: "Oswald", sans-serif;
+      font-weight: 500;
+      font-size: clamp(0.8rem, 1.1vw, 1.05rem);
+      letter-spacing: 0.42em;
+      text-transform: uppercase;
+      color: #d9b36a;
+      margin-bottom: clamp(0.8rem, 2vh, 1.4rem);
+    }
+    .label::before { content: ""; width: clamp(2.5rem, 5vw, 4.5rem); height: 2px; background: #d9b36a; }
+    h1 {
+      font-family: "Bebas Neue", "Oswald", sans-serif;
+      font-weight: 400;
+      text-transform: uppercase;
+      font-size: clamp(3.6rem, 9.2vw, 9.5rem);
+      line-height: 0.9;
+      letter-spacing: 0.015em;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.6);
+    }
+    h1 .l2 { color: rgba(244,241,234,0.72); }
+    h1 .ln { white-space: nowrap; }
+    h1 .l3 { display: inline-block; color: #f4f1ea; }
+    @media (max-width: 640px) {
+      h1 { font-size: clamp(3rem, 15.5vw, 4.8rem); }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="block">
+      <p class="label">Coming soon</p>
+      <h1>
+        <span class="ln">From teardown</span><br><span class="ln l2">to test drive —</span><br><span class="ln l3">under control.</span>
+      </h1>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Preview 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: #000; }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      background: #000 url("assets/hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero { background-color: #000; }
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(115deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.5) 30%, rgba(0,0,0,0.05) 62%),
+        radial-gradient(ellipse 90% 80% at 50% 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.5) 100%);
+    }
+    .frame {
+      position: absolute; z-index: 2;
+      inset: clamp(0.8rem, 2.2vw, 2rem);
+      border: 1px solid rgba(255,255,255,0.28);
+      pointer-events: none;
+    }
+    .frame::before, .frame::after, .frame i::before, .frame i::after {
+      content: ""; position: absolute; width: 14px; height: 14px; border: 2px solid #fff;
+    }
+    .frame::before { top: -2px; left: -2px; border-right: 0; border-bottom: 0; }
+    .frame::after { top: -2px; right: -2px; border-left: 0; border-bottom: 0; }
+    .frame i::before { bottom: -2px; left: -2px; border-right: 0; border-top: 0; }
+    .frame i::after { bottom: -2px; right: -2px; border-left: 0; border-top: 0; }
+    .topbar, .bottombar {
+      position: absolute; z-index: 3;
+      left: clamp(1.6rem, 4vw, 3.6rem); right: clamp(1.6rem, 4vw, 3.6rem);
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 500;
+      font-size: clamp(0.62rem, 0.85vw, 0.8rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+    }
+    .topbar { top: clamp(1.6rem, 4.5vh, 3.2rem); }
+    .bottombar { bottom: clamp(1.6rem, 4.5vh, 3.2rem); }
+    .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #fff; margin-right: 0.7em;  vertical-align: 1px; }
+    .panel {
+      position: absolute; z-index: 3;
+      left: clamp(1.6rem, 5vw, 5rem);
+      top: clamp(5.5rem, 16vh, 9.5rem);
+      width: min(84vw, 760px);
+      padding: 0 0 0 clamp(1rem, 2vw, 1.8rem);
+      text-align: left;
+      border-left: 2px solid rgba(255,255,255,0.85);
+      color: #fff;
+    }
+    .panel .idx {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(0.62rem, 0.8vw, 0.78rem);
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: clamp(0.8rem, 2vh, 1.4rem);
+    }
+    h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 500;
+      font-size: clamp(2.2rem, 5.6vw, 5.4rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+    }
+    h1 .em { font-weight: 700; display: block; }
+    @media (max-width: 640px) {
+      h1 { font-size: clamp(2.2rem, 10.5vw, 3.2rem); }
+      
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="frame"><i></i></div>
+    <div class="topbar"><span><span class="dot"></span>Coming soon</span></div>
+    <div class="panel">
+      
+      <h1>From teardown<br>to test drive —<span class="em">under control.</span></h1>
+    </div>
+    
+  </main>
+</body>
+</html>

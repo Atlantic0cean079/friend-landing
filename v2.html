@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Preview 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: #000; }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      background: #000 url("assets/hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.55) 30%, rgba(0,0,0,0.15) 55%, rgba(0,0,0,0.25) 100%),
+        radial-gradient(ellipse 120% 100% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%);
+    }
+    .block {
+      position: absolute; z-index: 1;
+      top: clamp(1.8rem, 5vh, 3.5rem);
+      left: 50%; transform: translateX(-50%);
+      width: min(92vw, 1100px);
+      text-align: center;
+      color: #f6f1e7;
+    }
+    .tag {
+      font-family: "Cormorant SC", "Playfair Display", serif;
+      font-weight: 600;
+      font-size: clamp(0.85rem, 1.2vw, 1.15rem);
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: #e6d3a8;
+      padding-left: 0.5em;
+    }
+    .rule {
+      width: 1px; height: clamp(1.6rem, 4vh, 3rem);
+      background: linear-gradient(to bottom, rgba(230,211,168,0), #e6d3a8);
+      margin: clamp(0.8rem, 2vh, 1.4rem) auto clamp(0.8rem, 2vh, 1.4rem);
+    }
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.6rem, 6vw, 6rem);
+      line-height: 1.08;
+      letter-spacing: 0.005em;
+      text-shadow: 0 3px 24px rgba(0,0,0,0.6);
+    }
+    h1 em { font-style: italic; font-weight: 500; color: #f1e2bf; }
+    .ornament {
+      display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+      margin-top: clamp(1rem, 2.5vh, 1.8rem);
+    }
+    .ornament span { width: clamp(2.5rem, 6vw, 5rem); height: 1px; background: rgba(230,211,168,0.75); }
+    .ornament i { width: 6px; height: 6px; border: 1px solid #e6d3a8; transform: rotate(45deg); display: block; }
+    @media (max-width: 640px) {
+      h1 { font-size: clamp(2.6rem, 12vw, 3.6rem); }
+      .block { top: clamp(2.5rem, 8vh, 4rem); }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="block">
+      <p class="tag">Coming soon</p>
+      <div class="rule"></div>
+      <h1>From teardown<br>to test drive&nbsp;—<br><em>under control.</em></h1>
+      
+    </div>
+  </main>
+</body>
+</html>

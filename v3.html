@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Preview 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: #000; }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      background: #000 url("assets/hero.jpg") center center / cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.72) 30%, rgba(0,0,0,0.15) 62%, rgba(0,0,0,0.25) 100%);
+    }
+    .block {
+      position: absolute; z-index: 1;
+      left: 0; right: 0;
+      bottom: clamp(2.2rem, 8vh, 5.5rem);
+      padding: 0 1.25rem;
+      text-align: center;
+      color: #fff;
+    }
+    .small {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.55em;
+      font-size: clamp(0.78rem, 1.3vw, 1.2rem);
+      line-height: 1.9;
+      color: rgba(255,255,255,0.88);
+      padding-left: 0.55em;
+    }
+    h1 {
+      font-family: "Anton", Impact, sans-serif;
+      font-weight: 400;
+      text-transform: uppercase;
+      font-size: clamp(3.6rem, 11vw, 10.5rem);
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      margin-top: clamp(0.6rem, 1.5vh, 1.2rem);
+      color: #f2a33a;
+      text-shadow: 0 6px 40px rgba(0,0,0,0.7);
+    }
+    .bar {
+      width: clamp(3rem, 6vw, 5rem); height: 3px;
+      background: #f2a33a;
+      margin: clamp(1rem, 2.5vh, 1.8rem) auto 0;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: clamp(4rem, 21vw, 6rem); }
+      .small { letter-spacing: 0.42em; padding-left: 0.42em; }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="block">
+      <p class="small">From teardown<br>to test drive</p>
+      <h1>Under control.</h1>
+      <div class="bar"></div>
+    </div>
+  </main>
+</body>
+</html>
