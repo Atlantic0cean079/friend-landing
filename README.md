@@ -2,7 +2,7 @@
 
 Minimal single-page static landing page (plain HTML/CSS).
 
-- `index.html` — page markup, title "Coming soon", centered headline "From teardown to test drive — under control."
+- `index.html` — page markup, title "Coming soon", headline "From teardown to test drive — under control." in variant 1 style (Bebas Neue, bottom-left, gold "Coming soon" label; styles inline)
 - `style.css` — full-viewport hero background, scrim, headline styling
 - `assets/hero.jpg` — hero background image
 
