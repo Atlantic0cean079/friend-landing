@@ -2,7 +2,7 @@
 
 Minimal single-page static landing page (plain HTML/CSS).
 
-- `index.html` — page markup, title "Coming soon", centered headline «Управляй мечтой»
+- `index.html` — page markup, title "Coming soon", centered headline "Coming soon"
 - `style.css` — full-viewport hero background, scrim, headline styling
 - `assets/hero.jpg` — hero background image
 
