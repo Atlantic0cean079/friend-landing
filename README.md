@@ -8,9 +8,7 @@ Minimal single-page static landing page (plain HTML/CSS).
 
 ## Hero image credit
 
-Photo: "A Black Mercedes-Benz G-Class" by **Jae Park** on Pexels
-Source: https://www.pexels.com/photo/a-black-mercedes-benz-g-class-14445436/
-License: Pexels License (free to use)
+Photo: provided by the owner (classic silver Mercedes-Benz in a workshop).
 
 ## Hosting
 
